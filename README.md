@@ -6,6 +6,16 @@ Doblaje turns English videos into Spanish on your Windows PC. Paste a YouTube li
 
 You don't need a GitHub account. You don't need to install Python or anything else first.
 
+## Doblaje for Mac (new, not tested on a Mac yet)
+
+[Download Doblaje-Mac.zip](https://github.com/erpic3-web/doblaje/releases/download/v1.1.4/Doblaje-Mac.zip) (macOS 12 or newer, Apple Silicon or Intel). It also has the new **Dub into English** option: a video in any language becomes an English video.
+
+1. Unzip it somewhere it can stay, for example your Documents folder.
+2. Right-click **setup-mac.command** and choose **Open**, then **Open** again. Setup installs Python, ffmpeg and the models (about 10-20 minutes, ~10 GB free space). It uses [Homebrew](https://brew.sh) if you have it; without Homebrew, install Python 3.12 from python.org first.
+3. Double-click **Doblaje.command**. The page opens in your browser. Paste your Gemini key, then dub.
+
+On a Mac the default voices are Gemini's own (one voice per character). "Their own voices" works too, but slowly, because Macs have no NVIDIA graphics card. There are no automatic updates on Mac: download the new zip and copy your `data` folder into it. The README inside the zip has the details. If something fails, please report what `data/logs/server.log` says.
+
 ## What you get
 
 - The video with Spanish voices. The original music and sound effects stay in.
